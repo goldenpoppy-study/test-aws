@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test aws
+  description: Service test aws created using Backstage software template
+  annotations:
+    #du an duoc day len github, backstage se dua vao day de lay ma nguon
+    github.com/project-slug: /test aws
+spec:
+  type: service
+  lifecycle: production
+  owner: 
